@@ -20,30 +20,6 @@ I enjoy solving real-world problems with data-driven solutions and designing sys
 
 ---
 
-## 📊 GitHub Stats
-
-<table align="center">
-  <tr>
-    <td>
-      <img
-        src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NitinSharma74&theme=tokyonight"
-        alt="Profile Summary"
-        width="100%"
-      />
-    </td>
-    <td>
-      <img
-        src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NitinSharma74&theme=tokyonight"
-        alt="GitHub Stats"
-        width="100%"
-      />
-    </td>
-  </tr>
-</table>
-
-
----
-
 ## 📫 Let’s Connect
 
 🔗 LinkedIn: https://www.linkedin.com/in/nitinsharma74/  
