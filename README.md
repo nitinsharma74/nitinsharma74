@@ -23,6 +23,6 @@ I enjoy solving real-world problems with data-driven solutions and designing sys
 ## 📫 Let’s Connect
 
 🔗 LinkedIn: https://www.linkedin.com/in/nitinsharma74/  
-🌐 Portfolio: https://nitinsharma74.github.io/
+🌐 Portfolio: https://nitinsharma74.vercel.app/
 
 ✨ Thanks for visiting!
