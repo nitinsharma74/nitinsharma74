@@ -1,5 +1,5 @@
 <!-- Welcome Header -->
-<h1 align="center">👋 Hi, I’m NITIN SHARMA</h1>
+<h1 align="center">NITIN SHARMA</h1>
 <h3 align="center">Senior Software Engineer | Data Engineering | Data Analytics Enthusiast</h3>
 
 ---
