@@ -1,28 +1,18 @@
-<!-- Welcome Header -->
-<h1 align="center">NITIN SHARMA</h1>
-<h3 align="center">Senior Software Engineer | Data Engineering | Data Analytics Enthusiast</h3>
+<a href="https://nitinsharma74.vercel.app/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <img src="./assets/hero-light.svg" width="100%" alt="Nitin Sharma, Senior Software Engineer, data engineering. Visit nitinsharma74.vercel.app">
+  </picture>
+</a>
 
----
+### About Me
 
-## 💼 About Me
+I'm a software engineer with a strong foundation in computer science, currently building reliable, scalable systems at **Crunchyroll**. I enjoy solving real-world problems with data and designing systems that help teams make better decisions.
 
-I’m a dedicated software engineer with a strong foundation in computer science and engineering, currently building reliable, scalable systems at **Crunchyroll**.  
-I enjoy solving real-world problems with data-driven solutions and designing systems that help teams make better decisions.
+### Core Skills
 
----
-
-## 🔧 Core Skills
-
-**Primary Focus:**  
-- Data Engineering & Analytics Pipelines  
-- Backend Services & System Design  
+- Data engineering and analytics pipelines
+- Backend services and system design
 - Data-driven decision enablement
 
----
-
-## 📫 Let’s Connect
-
-🔗 LinkedIn: https://www.linkedin.com/in/nitinsharma74/  
-🌐 Portfolio: https://nitinsharma74.vercel.app/
-
-✨ Thanks for visiting!
+**[See my work on my website →](https://nitinsharma74.vercel.app/)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/nitinsharma74/)
